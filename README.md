@@ -1,4 +1,4 @@
-# Prozorko
+# Window_tool
 
 A small Windows app that waits for selected programs to start and moves them to a chosen monitor, either maximized or borderless fullscreen.
 
